@@ -138,7 +138,7 @@ Page-Specific
 /* PAGE: Home */
 .hero.home {
     /* Add a background image for the hero section */
-    background: url(/images/hero.png);
+    background: url(/jnugalPortfolio.github.io/images/hero.png);
 
     /* Adjust image size to cover the entire section */
     background-size: cover;
@@ -163,7 +163,7 @@ Page-Specific
 /* PAGE: Short Films */
 .hero.short-films {
     /* Add a background image for the hero section */
-    background: url(/images/hero.png);
+    background: url(/jnugalPortfolio.github.io/images/hero.png);
 
     /* Adjust image size to cover the entire section */
     background-size: cover;
