@@ -163,7 +163,7 @@ Page-Specific
 /* PAGE: Short Films */
 .hero.short-films {
     /* Add a background image for the hero section */
-    background: url(/images/Rectangle\ 37\ \(1\).png);
+    background: url(/images/hero.png);
 
     /* Adjust image size to cover the entire section */
     background-size: cover;
