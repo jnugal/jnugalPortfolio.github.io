@@ -23,9 +23,6 @@ Global Styles and UI Components
     /* Optional: Make the navbar background transparent */
     background-color: var(--bs-primary);
 
-    /* Optional: Move the navbar is positioned over the hero */
-    position: absolute;
-
     /* Optional: Stretch the navbar across the full width */
     width: 100%;
 
@@ -72,8 +69,35 @@ body {
     background-color: #432874;
     color: var(--bs-white)
 }
+/* Global spacing */
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+}
 
+/* Main sections */
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Hero section */
+.hero {
+    padding: 80px 0;
+}
+
+/* Project descriptions */
+.projects p {
+    margin-bottom: 24px;
+}
+
+/* Footer */
+footer {
+    padding: 60px 0 30px
+}
 /********************************
 Typography
 **********************************/
@@ -231,4 +255,13 @@ Page-Specific
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+/* Make YouTube videos responsive */
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+    border: 0
+    display: block;
 }
