@@ -31,11 +31,13 @@ Global Styles and UI Components
 
     /* Optional: Add inner spacing to the navbar */
     padding: 1rem;
+
     a {
-  color: white;
-  font-weight: bold;
+        color: white;
+        font-weight: bold;
+    }
 }
-}
+
 footer {
     /* Change footer background color */
     background-color: var(--bs-primary);
@@ -89,15 +91,14 @@ h3 {
     /* Optional: Adjust font-size of heading 3 */
     font-size: 1.75rem;
 }
+
 h4 {
     /* Optional: Adjust font-size of heading 4 */
     font-size: 1.5rem;
 }
 
 h5,
-h6
-
-.display-1 {
+h6 .display-1 {
     /* Optional: Customizes display-1 style based on my Figma UI kit */
     font-weight: 400;
     font-size: 8rem;
@@ -164,6 +165,56 @@ Page-Specific
 .hero.short-films {
     /* Add a background image for the hero section */
     background: url(https://jnugal.github.io/jnugalPortfolio.github.io/images/shortfilm.png);
+
+    /* Adjust image size to cover the entire section */
+    background-size: cover;
+
+    /* Center the background image */
+    background-position: center;
+
+    /* Optional: Color text white */
+    color: var(--bs-white);
+
+    /* Optional: Add a full-height hero section */
+    height: 75vh;
+    /* Optional: Add necessary props to center the text in the middle of the hero */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/********************************
+Page-Specific
+**********************************/
+/* PAGE: Music */
+.hero.music {
+    /* Add a background image for the hero section */
+    background: url(https://jnugal.github.io/jnugalPortfolio.github.io/images/music.png);
+
+    /* Adjust image size to cover the entire section */
+    background-size: cover;
+
+    /* Center the background image */
+    background-position: center;
+
+    /* Optional: Color text white */
+    color: var(--bs-white);
+
+    /* Optional: Add a full-height hero section */
+    height: 75vh;
+    /* Optional: Add necessary props to center the text in the middle of the hero */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/********************************
+Page-Specific
+**********************************/
+/* PAGE: Graphic Design */
+.hero.graphic-design {
+    /* Add a background image for the hero section */
+    background: url(https://jnugal.github.io/jnugalPortfolio.github.io/images/graphicdesign.png);
 
     /* Adjust image size to cover the entire section */
     background-size: cover;
